@@ -1,0 +1,61 @@
+@charset "UTF-8";
+
+body{
+    background-color: rgb(104, 180, 142);
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    font-size: 35px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main{
+    background-color: cadetblue;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    margin: auto;
+    margin-top: 100px;
+    box-shadow: 5px 5px 10px black;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+::placeholder{
+    color: black;
+    font-weight: bold;
+}
+
+#Moeda{
+    width: 100px;
+    height: auto;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button{
+    width: 100px;
+    height: auto;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+#resultado{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}

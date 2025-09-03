@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de moeda </title>
+    <link rel="stylesheet" href="propriedades/css/style.css">
+</head>
+<body>
+    <main>
+        <h1>Conversor de moeda</h1>
+
+        <div class = "Container">
+            <input type="number" id = "valor" placeholder = "Digite o valor em R$: ">
+
+            <select id="Moeda">
+                <option value="Dolar">Dólar</option>
+                <option value="Euro">Euro</option>
+                <option value="Libra">Libra</option>
+            </select>
+
+            <button onclick="converter()" id="button">Converter</button>
+            <button onclick="Limpar()" id="buttonReiniciar"> Reiniciar</button>
+            
+            <div class = "resultado" id="resultado"></div>
+        </div>
+
+    </main>
+</body>
+<script src="propriedades/js/function.js"></script>
+</html>
